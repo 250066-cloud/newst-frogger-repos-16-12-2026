@@ -54,6 +54,7 @@ namespace Frogger
 
         private void butPlay_Click(object sender, EventArgs e)
         {
+            Program.score = 0;
             next = "Game";
             Skins.frogSkin = "default";
             Close();
